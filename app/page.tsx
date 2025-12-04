@@ -1,6 +1,6 @@
-import Hero from "../components/Hero";
-import CategoryFilters from "../components/CategoryFilters";
-import ProductCard from "../components/ProductCard";
+import Hero from "./component/Hero";
+import CategoryFilters from "./component/CategoryFilers";
+import ProductCard from "./component/ProductCard";
 
 const products = [
   { id: 1, name: "Linen Summer Shirt", price: 8500, img: "https://picsum.photos/seed/1/800/600", tag: "New" },
@@ -16,6 +16,7 @@ export default function Home() {
     <>
       <Hero />
       <CategoryFilters />
+      
 
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="flex items-center justify-between mb-6">

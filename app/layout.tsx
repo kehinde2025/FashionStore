@@ -1,6 +1,6 @@
 import "./globals.css";
-import Navbar from "../components/Navbar";
-import Footer from "../components/Footer";
+import Navbar from "./component/Navbar";
+import Footer from "./component/Footer";
 import { ReactNode } from "react";
 
 interface RootLayoutProps {
